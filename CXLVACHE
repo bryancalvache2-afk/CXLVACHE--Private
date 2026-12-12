@@ -7,19 +7,6 @@ local CoreGui = game:GetService("CoreGui")
 
 local LocalPlayer = Players.LocalPlayer
 
-----------------------------------------------------------------
--- 1. WHITELIST Y ACCESO
-----------------------------------------------------------------
-local allowedUsernames = {
-    "ianjajajjajajapolo1",
-    "XxrenacimientosxX",
-    "supercloud_sabe2110",
-    "TrueKiIler",
-    "Kawarokiu",
-    "demonrey_666",
-    ¨Soysakura_7¨,
-}
-
 local isAllowed = false
 local playerUsername = string.lower(LocalPlayer.Name)
 
