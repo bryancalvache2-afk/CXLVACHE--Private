@@ -2,6 +2,9 @@
 --          CXLVACHE--Private
 -- =============================================
 
+local Players = game:GetService("Players")
+local LocalPlayer = Players.LocalPlayer
+
 local KeyFrame = Instance.new("ScreenGui")
 local Main = Instance.new("Frame")
 local Titulo = Instance.new("TextLabel")
@@ -9,7 +12,7 @@ local Caja = Instance.new("TextBox")
 local Boton = Instance.new("TextButton")
 
 KeyFrame.Name = "CXLVACHEPrivate"
-KeyFrame.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+KeyFrame.Parent = LocalPlayer.PlayerGui
 
 Main.Name = "Main"
 Main.Parent = KeyFrame
