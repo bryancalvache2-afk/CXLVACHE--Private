@@ -1,0 +1,58 @@
+-- =============================================
+--          CXLVACHE--Private
+-- =============================================
+
+local KeyFrame = Instance.new("ScreenGui")
+local Main = Instance.new("Frame")
+local Titulo = Instance.new("TextLabel")
+local Caja = Instance.new("TextBox")
+local Boton = Instance.new("TextButton")
+
+KeyFrame.Name = "CXLVACHEPrivate"
+KeyFrame.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+
+Main.Name = "Main"
+Main.Parent = KeyFrame
+Main.BackgroundColor3 = Color3.fromRGB(20, 60, 20) -- 🟢 Color verde
+Main.Size = UDim2.new(0, 300, 0, 200)
+Main.Position = UDim2.new(0.5, -150, 0.5, -100)
+Main.BorderSizePixel = 0
+
+Titulo.Name = "Titulo"
+Titulo.Parent = Main
+Titulo.BackgroundTransparency = 1
+Titulo.Text = "CXLVACHE--Private" -- 📛 Nombre
+Titulo.TextColor3 = Color3.fromRGB(255, 255, 255)
+Titulo.TextSize = 26
+Titulo.Size = UDim2.new(1, 0, 0, 40)
+Titulo.Position = UDim2.new(0, 0, 0, 10)
+
+Caja.Name = "Caja"
+Caja.Parent = Main
+Caja.BackgroundColor3 = Color3.fromRGB(40, 90, 40)
+Caja.Text = ""
+Caja.PlaceholderText = "Escribe la clave..."
+Caja.TextColor3 = Color3.fromRGB(255, 255, 255)
+Caja.Size = UDim2.new(0.9, 0, 0, 40)
+Caja.Position = UDim2.new(0.05, 0, 0, 70)
+
+Boton.Name = "Boton"
+Boton.Parent = Main
+Boton.BackgroundColor3 = Color3.fromRGB(0, 160, 0)
+Boton.Text = "ENTRAR"
+Boton.TextColor3 = Color3.fromRGB(255, 255, 255)
+Boton.Size = UDim2.new(0.9, 0, 0, 40)
+Boton.Position = UDim2.new(0.05, 0, 0, 130)
+
+-- 🗝️ CLAVE CORRECTA
+local claveCorrecta = "PAIN"
+
+Boton.MouseButton1Click:Connect(function()
+    if Caja.Text == claveCorrecta then
+        Main:Destroy()
+        print("✅ Key correcta!")
+        -- AQUÍ PONES LO QUE QUIERES QUE PASE AL PONER LA KEY
+    else
+        print("❌ Key incorrecta")
+    end
+end)
